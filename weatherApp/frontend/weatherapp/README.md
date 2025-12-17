@@ -1,16 +1,46 @@
-# React + Vite
+# 🌤️ Mausam – Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Mausam is a modern, responsive weather application built using **React + Vite** that provides real-time weather information based on the user's **current location**, **searched city**, or **voice input**.
 
-Currently, two official plugins are available:
+The app uses the **OpenWeather APIs** to fetch accurate weather data using **latitude and longitude**, ensuring precise results even for cities with the same name.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 📍 **Automatic location detection** using browser geolocation
+- 🌍 **City search with autocomplete suggestions**
+- 🎤 **Voice search** for hands-free city lookup
+- 🌡️ **Real-time weather data** (temperature, feels-like, humidity, wind, etc.)
+- 🌅 **Sunrise & Sunset timings**
+- ⌨️ **Keyboard navigation** for suggestions (↑ ↓ Enter Esc)
+- ⚡ **Debounced API calls** for better performance
+- 🎨 **Modern UI** with Tailwind CSS
+- 🔐 **Environment variable support** for API keys
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧠 How It Works (Architecture)
+
+User Input (Text / Voice / Location)
+↓
+Geocoding API (City → Lat/Lon)
+↓
+Weather API (Lat/Lon based)
+↓
+UI Rendering
+
+
+👉 Weather is **always fetched using latitude & longitude** for accuracy.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React (Vite)
+- **Styling:** Tailwind CSS
+- **APIs:** OpenWeather (Weather + Geocoding)
+- **Browser APIs:** Geolocation API, Web Speech API
+- **Version Control:** Git & GitHub
+
+---
